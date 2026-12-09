@@ -2,7 +2,7 @@
 
 ### Currently
 
-Working as an FDE at [Federato](https://www.federato.ai/).  
+Working as a Software Engineer.
 Completing my Master's Degree part time at Georgia Tech.
 
 ### Other things I am working on...
